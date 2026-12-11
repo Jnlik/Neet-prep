@@ -1,0 +1,29 @@
+{
+  "test": {
+    "title": "Physics Demo — Angular Impulse (Eklavya JEE Main, Q4)",
+    "description": "Single-question guest demo adapted from Eklavya JEE Main — Part Test 1, Physics Section 1, Question 4. This is JEE Main-style material, not an official NEET question. Start as a guest and submit to reveal the answer and solution.",
+    "category": "Physics demo",
+    "duration_minutes": 3,
+    "marking": {
+      "correct": 4,
+      "incorrect": -1,
+      "unanswered": 0
+    }
+  },
+  "questions": [
+    {
+      "id": "eklavyajee-main-part-test-1-q4",
+      "subject": "Physics",
+      "topic": "Dimensional analysis — rotational motion",
+      "question": "The dimensional formula of the ratio of the angular impulse delivered to a rigid body to its moment of inertia about the same axis is:",
+      "options": {
+        "A": "[M L² T⁻¹]",
+        "B": "[T⁻¹]",
+        "C": "[L² T⁻¹]",
+        "D": "[T⁻²]"
+      },
+      "correct_answer": "B",
+      "explanation": "Angular impulse equals the change in angular momentum: [τΔt] = [M L² T⁻²][T] = [M L² T⁻¹]. Moment of inertia has dimensions [M L²], so their ratio is [T⁻¹]. This is also the dimension of angular velocity. The supplied paper's answer key marks option B."
+    }
+  ]
+}
