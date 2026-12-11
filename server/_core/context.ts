@@ -1,7 +1,7 @@
 import type { CreateExpressContextOptions } from "@trpc/server/adapters/express";
-import type { User } from "../../drizzle/schema";
-import { sdk } from "./sdk";
-import { resolveAppSession } from "./app-session";
+import type { User } from "../../../drizzle/schema";
+import { sdk } from "../sdk";
+import { resolveAppSession } from "../app-session";
 
 export type TrpcContext = {
   req: CreateExpressContextOptions["req"];

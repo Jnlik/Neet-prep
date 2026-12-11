@@ -2,13 +2,13 @@ import "dotenv/config";
 import express from "express";
 import { createServer } from "http";
 import { createExpressMiddleware } from "@trpc/server/adapters/express";
-import { registerOAuthRoutes } from "./oauth";
-import { registerStorageProxy } from "./storageProxy";
+import { registerOAuthRoutes } from "../oauth";
+import { registerStorageProxy } from "../storageProxy";
 import { appRouter } from "../routers";
-import { createContext } from "./context";
-import { createCorsMiddleware } from "./cors";
-import { authRateLimit } from "./auth-rate-limit";
-import { clearLegacySessionCookie } from "./cookies";
+import { createContext } from "../context";
+import { createCorsMiddleware } from "../cors";
+import { authRateLimit } from "../auth-rate-limit";
+import { clearLegacySessionCookie } from "../cookies";
 
 async function startServer() {
   const app = express();

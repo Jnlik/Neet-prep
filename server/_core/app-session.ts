@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { and, eq, gt } from "drizzle-orm";
 import { parse as parseCookie } from "cookie";
 import type { Request } from "express";
-import { appSessions, users } from "../../drizzle/schema";
+import { appSessions, users } from "../../../drizzle/schema";
 import { getDb } from "../db";
 
 export const APP_SESSION_COOKIE = "neet_session";
