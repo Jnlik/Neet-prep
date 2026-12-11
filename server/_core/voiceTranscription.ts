@@ -27,7 +27,7 @@
  * });
  * ```
  */
-import { ENV } from "./env";
+import { ENV } from "../env";
 
 export type TranscribeOptions = {
   audioUrl: string; // URL to the audio file (e.g., S3 URL)

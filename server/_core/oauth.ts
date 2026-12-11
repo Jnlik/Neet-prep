@@ -1,11 +1,11 @@
-import { ONE_YEAR_MS } from "../../shared/const.js";
+import { ONE_YEAR_MS } from "../../../shared/const.js";
 import type { Express, Request, Response } from "express";
 import { getUserByOpenId, upsertUser } from "../db";
 import {
   getSessionCookieName,
   getSessionCookieOptions,
-} from "./cookies";
-import { sdk } from "./sdk";
+} from "../cookies";
+import { sdk } from "../sdk";
 
 function getQueryParam(req: Request, key: string): string | undefined {
   const value = req.query[key];

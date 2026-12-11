@@ -1,6 +1,6 @@
 import type { RequestHandler } from "express";
 import { BlockList, isIP } from "node:net";
-import { isUntrustedCookieMutation } from "./auth-rate-limit";
+import { isUntrustedCookieMutation } from "../auth-rate-limit";
 
 const LOOPBACK_IPS = new BlockList();
 LOOPBACK_IPS.addSubnet("127.0.0.0", 8, "ipv4");
